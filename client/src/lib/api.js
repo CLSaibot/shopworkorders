@@ -91,6 +91,7 @@ export const pauseWork = (woId, reason) => rpc('pause_work', { p_wo: woId, p_rea
 export const completeWork = (woId, resolution) => rpc('complete_work', { p_wo: woId, p_resolution: resolution || null });
 export const cancelWork = (woId, reason) => rpc('cancel_work_order', { p_wo: woId, p_reason: reason || null });
 export const reopenWork = (woId) => rpc('reopen_work_order', { p_wo: woId });
+export const setWorkOrderPriority = (woId, priority) => rpc('set_work_order_priority', { p_wo: woId, p_priority: priority });
 
 export const updateWorkOrder = (id, fields) => q(supabase.from('work_orders').update(fields).eq('id', id));
 

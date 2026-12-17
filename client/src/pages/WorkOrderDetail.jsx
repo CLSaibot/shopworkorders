@@ -16,12 +16,12 @@ import { useAuth } from '../lib/auth';
 import { useLoad, useTick, useToast, useRealtime, useRefreshTimer } from '../lib/hooks';
 import {
   getWorkOrder, listTimeEntries, listParts, listEvents, listAttachments, uploadAttachment, deleteAttachment,
-  addComment, addTimeEntry, deleteTimeEntry, listInventory, addPart, deletePart, saveInventoryItem, updateWorkOrder,
+  addComment, addTimeEntry, deleteTimeEntry, listInventory, addPart, deletePart, saveInventoryItem, updateWorkOrder, setWorkOrderPriority,
 } from '../lib/api';
 import {
   fmtDateTime, fmtHours, fmtMoney, fmtMeter, fmtTime, fmtDate, laborHours, fmtClock, initials, dayjs,
 } from '../lib/format';
-import { PART_SOURCE, UNITS } from '../lib/meta';
+import { PART_SOURCE, UNITS, PRIORITY, PRIORITY_KEYS } from '../lib/meta';
 import { StatusChip, PriorityLabel, EquipmentAvatar, Loading, ErrorBlock, KeyValue } from '../components/ui';
 import { Gallery, MediaPickers } from '../components/Media';
 import { useWorkflow, WorkflowBar } from '../components/Workflow';
@@ -111,7 +111,18 @@ export default function WorkOrderDetail() {
           <Stack direction="row" spacing={1} alignItems="center" flexWrap="wrap" useFlexGap>
             <Typography color="text.secondary" fontWeight={500}>Work order #{w.id}</Typography>
             <StatusChip status={w.status} />
-            <PriorityLabel priority={w.priority} />
+            {closed ? <PriorityLabel priority={w.priority} /> : (
+              <TextField select size="small" value={w.priority} aria-label="Priority"
+                onChange={async (e) => {
+                  try { await setWorkOrderPriority(w.id, e.target.value); wo.reload(); events.reload(); toast(`Priority set to ${PRIORITY[e.target.value].label}`); }
+                  catch (err) { toast(err.message); }
+                }}
+                sx={{ minWidth: 170, '& .MuiInputBase-input': { py: 0.5, color: PRIORITY[w.priority]?.color, fontWeight: 600 } }}>
+                {PRIORITY_KEYS.map((k) => (
+                  <MenuItem key={k} value={k} sx={{ color: PRIORITY[k].color, fontWeight: 600 }}>{PRIORITY[k].label}</MenuItem>
+                ))}
+              </TextField>
+            )}
           </Stack>
           <Typography variant="h4" component="h1" sx={{ fontSize: { xs: '1.45rem', sm: '1.85rem' }, mt: 0.5, overflowWrap: 'anywhere' }}>
             {w.title}

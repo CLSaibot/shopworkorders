@@ -26,7 +26,7 @@ export default function ReportIssueDialog({ open, onClose, equipment, initialEqu
   const [time, setTime] = useState('');
   const [title, setTitle] = useState('');
   const [details, setDetails] = useState('');
-  const [priority, setPriority] = useState('normal');
+  const [priority, setPriority] = useState('2');
   const [files, setFiles] = useState([]);
   const [fileStatus, setFileStatus] = useState({});
   const [busy, setBusy] = useState(false);
@@ -40,7 +40,7 @@ export default function ReportIssueDialog({ open, onClose, equipment, initialEqu
     setEq(initialEquipment || null);
     setDate(now.format('YYYY-MM-DD'));
     setTime(now.format('HH:mm'));
-    setTitle(''); setDetails(''); setPriority('normal'); setFiles([]); setFileStatus({});
+    setTitle(''); setDetails(''); setPriority('2'); setFiles([]); setFileStatus({});
     setError(null); setBusy(false); setTouched(false);
   }, [open, initialEquipment]);
 
@@ -142,14 +142,17 @@ export default function ReportIssueDialog({ open, onClose, equipment, initialEqu
             disabled={busy}
           />
           <Box>
-            <Typography variant="body2" color="text.secondary" sx={{ mb: 1, fontWeight: 500 }}>How bad is it?</Typography>
+            <Typography variant="body2" color="text.secondary" sx={{ mb: 1, fontWeight: 500 }}>Priority</Typography>
             <ToggleButtonGroup exclusive value={priority} onChange={(_, v) => v && setPriority(v)} size="small" disabled={busy}
               sx={{ flexWrap: 'wrap' }}>
-              <ToggleButton value="low">Low</ToggleButton>
-              <ToggleButton value="normal">Normal</ToggleButton>
-              <ToggleButton value="high">High</ToggleButton>
-              <ToggleButton value="urgent">Down / unsafe</ToggleButton>
+              <ToggleButton value="0" sx={{ color: '#BA1A1A' }}>P0 Emergency</ToggleButton>
+              <ToggleButton value="1">P1 High</ToggleButton>
+              <ToggleButton value="2">P2 Normal</ToggleButton>
+              <ToggleButton value="3">P3 Low</ToggleButton>
             </ToggleButtonGroup>
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.5 }}>
+              {priority === '0' ? 'P0 means it must be fixed by the end of today.' : priority === '1' ? 'Next highest priority.' : priority === '2' ? 'Lower priority.' : 'Lowest priority.'}
+            </Typography>
           </Box>
           <Box>
             <Typography variant="body2" color="text.secondary" sx={{ mb: 1, fontWeight: 500 }}>

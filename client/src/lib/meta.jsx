@@ -27,12 +27,15 @@ export const EQ_STATUS = {
   retired:        { label: 'Retired', bg: '#ECEEEA', fg: '#5F655C' },
 };
 
+// 0 = emergency (done by end of day) … 3 = lowest.
 export const PRIORITY = {
-  low:    { label: 'Low',    color: '#5F655C' },
-  normal: { label: 'Normal', color: '#1F5FA8' },
-  high:   { label: 'High',   color: '#B26A00' },
-  urgent: { label: 'Urgent', color: '#BA1A1A' },
+  '0': { label: 'P0 · Emergency', short: 'P0', hint: 'Must be done by end of day', color: '#BA1A1A' },
+  '1': { label: 'P1 · High',      short: 'P1', hint: 'Next highest priority',      color: '#B26A00' },
+  '2': { label: 'P2 · Normal',    short: 'P2', hint: 'Lower priority',             color: '#1F5FA8' },
+  '3': { label: 'P3 · Low',       short: 'P3', hint: 'Lowest priority',            color: '#5F655C' },
 };
+export const PRIORITY_KEYS = ['0', '1', '2', '3'];
+export const byPriority = (a, b) => (Number(a.priority ?? 2) - Number(b.priority ?? 2));
 
 export const PART_SOURCE = {
   shop_stock: 'Shop stock',

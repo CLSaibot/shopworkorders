@@ -19,7 +19,7 @@ import { useAuth } from '../lib/auth';
 import { useLoad, useRealtime, useActiveTimer, useTick, useToast } from '../lib/hooks';
 import { listEquipment, listMyEquipmentLinks, listWorkOrders, setFavorite } from '../lib/api';
 import { greeting, firstName, fmtClock, dayjs } from '../lib/format';
-import { OPEN_STATUSES } from '../lib/meta';
+import { OPEN_STATUSES, byPriority } from '../lib/meta';
 import { EquipmentCard, WorkOrderRow } from '../components/Cards';
 import { SectionTitle, EmptyState, Loading, ErrorBlock, StatTile } from '../components/ui';
 import ReportIssueDialog from '../components/ReportIssueDialog';
@@ -192,7 +192,7 @@ function ShopDashboard() {
   const eqById = useMemo(() => new Map((eq.data || []).map((e) => [e.id, e])), [eq.data]);
   const withEq = (o) => ({ ...o, equipment: { ...o.equipment, current_hours: eqById.get(o.equipment_id)?.current_hours } });
   const by = (s) => (orders.data || []).filter((o) => o.status === s).map(withEq)
-    .sort((a, b) => ['urgent', 'high', 'normal', 'low'].indexOf(a.priority) - ['urgent', 'high', 'normal', 'low'].indexOf(b.priority) || a.id - b.id);
+    .sort((a, b) => byPriority(a, b) || a.id - b.id);
   const weekStart = dayjs().startOf('week');
   const doneThisWeek = (done.data || []).filter((o) => dayjs(o.completed_at).isAfter(weekStart)).length;
 

@@ -12,8 +12,7 @@ export function EqStatusChip({ status, size = 'small' }) {
 }
 
 export function PriorityLabel({ priority, hideNormal }) {
-  if (hideNormal && priority === 'normal') return null;
-  const m = PRIORITY[priority] || PRIORITY.normal;
+  const m = PRIORITY[priority] || PRIORITY['2'];
   return (
     <Stack direction="row" spacing={0.75} alignItems="center" component="span" sx={{ display: 'inline-flex' }}>
       <Box component="span" sx={{ width: 8, height: 8, borderRadius: 4, bgcolor: m.color }} />

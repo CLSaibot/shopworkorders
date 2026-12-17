@@ -6,7 +6,7 @@ import AddRounded from '@mui/icons-material/AddRounded';
 import { useAuth } from '../lib/auth';
 import { useLoad, useRealtime } from '../lib/hooks';
 import { listWorkOrders, listEquipment } from '../lib/api';
-import { OPEN_STATUSES } from '../lib/meta';
+import { OPEN_STATUSES, PRIORITY, PRIORITY_KEYS, byPriority } from '../lib/meta';
 import { PageHeader, EmptyState, Loading, ErrorBlock } from '../components/ui';
 import { WorkOrderRow } from '../components/Cards';
 import ReportIssueDialog from '../components/ReportIssueDialog';
@@ -25,6 +25,7 @@ export default function WorkOrders() {
   const [filter, setFilter] = useState('open');
   const [mineOnly, setMineOnly] = useState(!isManager);
   const [search, setSearch] = useState('');
+  const [prio, setPrio] = useState('all');
   const [report, setReport] = useState(false);
   const f = FILTERS.find((x) => x.key === filter);
   const orders = useLoad(() => listWorkOrders({ statuses: f.statuses, reportedBy: mineOnly ? user.id : undefined, limit: 500 }), [filter, mineOnly]);
@@ -33,11 +34,19 @@ export default function WorkOrders() {
 
   const shown = useMemo(() => {
     const s = search.trim().toLowerCase();
-    if (!s) return orders.data || [];
-    return (orders.data || []).filter((o) =>
+    let list = orders.data || [];
+    if (prio !== 'all') list = list.filter((o) => o.priority === prio);
+    if (s) list = list.filter((o) =>
       [String(o.id), o.title, o.equipment?.asset_number, o.equipment?.name, o.reporter?.full_name]
         .some((v) => v && v.toLowerCase().includes(s)));
-  }, [orders.data, search]);
+    // Most urgent first, then newest.
+    return [...list].sort((a, b) => byPriority(a, b) || b.id - a.id);
+  }, [orders.data, search, prio]);
+  const prioCount = useMemo(() => {
+    const c = {};
+    (orders.data || []).forEach((o) => { c[o.priority] = (c[o.priority] || 0) + 1; });
+    return c;
+  }, [orders.data]);
 
   return (
     <Box>
@@ -59,6 +68,15 @@ export default function WorkOrders() {
           <Chip key={x.key} label={x.label} onClick={() => setFilter(x.key)}
             variant={filter === x.key ? 'filled' : 'outlined'}
             sx={filter === x.key ? { bgcolor: 'm3.secondaryContainer', color: 'm3.onSecondaryContainer' } : undefined} />
+        ))}
+      </Stack>
+      <Stack direction="row" spacing={1} sx={{ mb: 2.5, overflowX: 'auto', pb: 0.5 }} alignItems="center">
+        <Chip label="All priorities" onClick={() => setPrio('all')} variant={prio === 'all' ? 'filled' : 'outlined'}
+          sx={prio === 'all' ? { bgcolor: 'm3.secondaryContainer', color: 'm3.onSecondaryContainer' } : undefined} />
+        {PRIORITY_KEYS.map((k) => (
+          <Chip key={k} label={`${PRIORITY[k].label} (${prioCount[k] || 0})`} onClick={() => setPrio(prio === k ? 'all' : k)}
+            variant={prio === k ? 'filled' : 'outlined'}
+            sx={prio === k ? { bgcolor: PRIORITY[k].color, color: '#fff' } : { borderColor: PRIORITY[k].color, color: PRIORITY[k].color }} />
         ))}
       </Stack>
       {orders.error ? <ErrorBlock error={orders.error} onRetry={orders.reload} /> : orders.loading && !orders.data ? <Loading /> : shown.length === 0 ? (

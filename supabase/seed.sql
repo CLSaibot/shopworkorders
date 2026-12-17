@@ -43,7 +43,7 @@ begin
                            checked_in_at, checked_in_by, hours_at_checkin, completed_at, completed_by, resolution)
   values ((select id from equipment where asset_number = 'M-101'),
           'Deck vibrating badly, blade looks bent',
-          'Hit a sprinkler head on the Johnson property. Deck shakes above half throttle.', 'high',
+          'Hit a sprinkler head on the Johnson property. Deck shakes above half throttle.', '1',
           'submitted', cory, d2 + interval '10 hours 15 minutes', d2 + interval '10 hours 20 minutes',
           null, null, null, null, null, null)
   returning id into wo1;
@@ -75,6 +75,6 @@ begin
   values ((select id from equipment where asset_number = 'T-201'),
           'Trimmer bogs down at full throttle',
           'Starts fine but dies when I squeeze the throttle all the way. Might be the fuel filter or carb.',
-          'normal', cory, now() - interval '3 hours')
+          '2', cory, now() - interval '3 hours')
   returning id into wo2;
 end $$;
