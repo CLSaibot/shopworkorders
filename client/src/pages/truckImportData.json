@@ -1,0 +1,804 @@
+{
+ "trucks": [
+  {
+   "asset_number": "TR-00",
+   "name": "Truck 0 \u2013 Cory's Sled",
+   "category": "Truck",
+   "make": "Toyota",
+   "model": "4Runner",
+   "serial": "JTEBU5JR4C5098430",
+   "year": 2012,
+   "truck": "Truck 0",
+   "notes": "Plate: 698M43. Van, 4x4, 5 seats."
+  },
+  {
+   "asset_number": "TR-01",
+   "name": "Truck 1 \u2013 OG GMC",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "1GTEK19T54E276296",
+   "year": 2004,
+   "truck": "Truck 1",
+   "notes": "Plate: 850M43. Short bed, 4x4, 5 seats, 5.3L, tires 265/75R16."
+  },
+  {
+   "asset_number": "TR-02",
+   "name": "Truck 2 \u2013 Kool Aid",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F250",
+   "serial": "3FTNF21L54MA08316",
+   "year": 2004,
+   "truck": "Truck 2",
+   "notes": "Plate: 387P61. Short bed, 4x4, 3 seats, 5.4L, tires 235/85R16."
+  },
+  {
+   "asset_number": "TR-03",
+   "name": "Truck 3 \u2013 Walter",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster",
+   "serial": "3C6LRVBG5ME510715",
+   "year": 2021,
+   "truck": "Truck 3",
+   "notes": "Plate: 321S09. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-04",
+   "name": "Truck 4 \u2013 Jesse",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster",
+   "serial": "3C6LRVBG4ME584224",
+   "year": 2021,
+   "truck": "Truck 4",
+   "notes": "Plate: 509T92. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-05",
+   "name": "Truck 5 \u2013 Green Goblin",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "2GTEK19T621363624",
+   "year": 2002,
+   "truck": "Truck 5",
+   "notes": "Plate: 641K62. Short bed, 4x4, 5 seats, 5.3L, tires 265/75R16."
+  },
+  {
+   "asset_number": "TR-06",
+   "name": "Truck 6 \u2013 Shredder",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "1GTN1TEX3CZ175241",
+   "year": 2012,
+   "truck": "Truck 6",
+   "notes": "Plate: 185E32. Long bed, 2x4, 3 seats, 4.3L, tires 245/70R17."
+  },
+  {
+   "asset_number": "TR-07",
+   "name": "Truck 7 \u2013 Toolbox F150",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F150",
+   "serial": "1FTRF17L3YNB54325",
+   "year": 2000,
+   "truck": "Truck 7",
+   "notes": "Plate: 851M43. Short bed, 2x4, 3 seats, 5.4L, tires 255/70R16."
+  },
+  {
+   "asset_number": "TR-08",
+   "name": "Truck 8 \u2013 Donner Party",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "1GTN2TE08CZ251679",
+   "year": 2012,
+   "truck": "Truck 8",
+   "notes": "Plate: 039P62. Short bed, 4x4, 3 seats, 5.3L, tires 265/70R17."
+  },
+  {
+   "asset_number": "TR-09",
+   "name": "Truck 9 \u2013 Virgin",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "1GTN1LEC4GZ156796",
+   "year": 2016,
+   "truck": "Truck 9",
+   "notes": "Plate: 763B09. Long bed, 2x4, 3 seats, 5.3L, tires 265/70R17."
+  },
+  {
+   "asset_number": "TR-10",
+   "name": "Truck 10 \u2013 Starbelly",
+   "category": "Truck",
+   "make": "Chevrolet",
+   "model": "Silverado",
+   "serial": "1GCNCPEX6DZ303295",
+   "year": 2013,
+   "truck": "Truck 10",
+   "notes": "Plate: 701J26. Long bed, 2x4, 3 seats, 4.3L, tires 245/70R17."
+  },
+  {
+   "asset_number": "TR-11",
+   "name": "Truck 11 \u2013 Dump Truck",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "W4500 Forward",
+   "serial": "4KDB4B1R8TJ000098",
+   "year": 1996,
+   "truck": "Truck 11",
+   "notes": "Plate: 806M43. Dump bed, 2x4, 3 seats, 5.7L, tires 225/75R16 HD."
+  },
+  {
+   "asset_number": "TR-12",
+   "name": "Truck 12 \u2013 Lime",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "1500",
+   "serial": "3C6JR7ET7JG219502",
+   "year": 2018,
+   "truck": "Truck 12",
+   "notes": "Plate: 601R95. Long bed, 4x4, 3 seats, 5.7L, tires 265/70R17."
+  },
+  {
+   "asset_number": "TR-13",
+   "name": "Truck 13 \u2013 Dejulio",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "1500",
+   "serial": "1C6RR6FT6KS692751",
+   "year": 2019,
+   "truck": "Truck 13",
+   "notes": "Plate: 965U33. Short bed, 2x4, 6 seats, 5.7L, tires 265/70R17."
+  },
+  {
+   "asset_number": "TR-14",
+   "name": "Truck 14 \u2013 F250",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F250",
+   "serial": "1FTNW20L04EA95436",
+   "year": 2004,
+   "truck": "Truck 14",
+   "notes": "Plate: 178F78. Short bed, 2x4, 6 seats, 5.4L, tires 235/85R16. Selling."
+  },
+  {
+   "asset_number": "TR-15",
+   "name": "Truck 15 \u2013 Rosemary",
+   "category": "Truck",
+   "make": "Chevrolet",
+   "model": "Silverado",
+   "serial": "1GCEC14X49Z233219",
+   "year": 2009,
+   "truck": "Truck 15",
+   "notes": "Plate: 184E32. Long bed, 2x4, 3 seats, 4.3L, tires 245/75R17."
+  },
+  {
+   "asset_number": "TR-16",
+   "name": "Truck 16 \u2013 Fiona",
+   "category": "Truck",
+   "make": "Isuzu",
+   "model": "W4500",
+   "serial": null,
+   "year": 2004,
+   "truck": "Truck 16",
+   "notes": "Plate: not listed. 2x4, 3 seats, 4.2L diesel, tires 225/70R19.5 HD."
+  },
+  {
+   "asset_number": "TR-17",
+   "name": "Truck 17 \u2013 Bobby",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster",
+   "serial": "3C6TRVBG9JE139862",
+   "year": 2018,
+   "truck": "Truck 17",
+   "notes": "Plate: 1123D6. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-18",
+   "name": "Truck 18 \u2013 Waterboy",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F150",
+   "serial": "1FTRF17293NB36119",
+   "year": 2003,
+   "truck": "Truck 18",
+   "notes": "Plate: 612J67. Long bed, 2x4, 2 seats, 4.2L, tires 235/70R16. Selling."
+  },
+  {
+   "asset_number": "TR-19",
+   "name": "Truck 19 \u2013 Packrat",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "Transit Connect",
+   "serial": "NM0LS7BN0DT147378",
+   "year": 2013,
+   "truck": "Truck 19",
+   "notes": "Plate: 019S01. Van, 2x4, 2 seats, 2.0L, tires 205/65R15."
+  },
+  {
+   "asset_number": "TR-20",
+   "name": "Truck 20 \u2013 Bruce",
+   "category": "Truck",
+   "make": "Toyota",
+   "model": "Tacoma",
+   "serial": "5TENL42N14Z426363",
+   "year": 2004,
+   "truck": "Truck 20",
+   "notes": "Plate: 122N62. Short bed, 2x4, 2.5 seats, 2.4L, tires 205/75R15."
+  },
+  {
+   "asset_number": "TR-21",
+   "name": "Truck 21 \u2013 Tundra",
+   "category": "Truck",
+   "make": "Toyota",
+   "model": "Tundra",
+   "serial": "5TFCY5F16LX026777",
+   "year": 2020,
+   "truck": "Truck 21",
+   "notes": "Plate: 913W56. Long bed, 4x4, 6 seats, 5.7L, tires 275/65R18."
+  },
+  {
+   "asset_number": "TR-22",
+   "name": "Truck 22 \u2013 Tuco",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster 2500",
+   "serial": "3C6TRVCG3KE533583",
+   "year": 2019,
+   "truck": "Truck 22",
+   "notes": "Plate: 005W77. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-23",
+   "name": "Truck 23 \u2013 Muscle Milk",
+   "category": "Truck",
+   "make": "Chevrolet",
+   "model": "Silverado C1500",
+   "serial": "2GCEC19X821165420",
+   "year": 2002,
+   "truck": "Truck 23",
+   "notes": "Plate: 334X12. Short bed, 2x4, 4.3L, tires 265/70R16."
+  },
+  {
+   "asset_number": "TR-24",
+   "name": "Truck 24 \u2013 Hamilton",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F250",
+   "serial": "1FT7X2B66DEA55990",
+   "year": 2013,
+   "truck": "Truck 24",
+   "notes": "Plate: 386X39. Long bed, 4x4, 6 seats, 6.2L, tires 285/75R17."
+  },
+  {
+   "asset_number": "TR-25",
+   "name": "Truck 25 \u2013 Rodney",
+   "category": "Truck",
+   "make": "Ford",
+   "model": "F150",
+   "serial": "1FTDF1727VKD17007",
+   "year": 1998,
+   "truck": "Truck 25",
+   "notes": "Plate: 8998B8. Short bed, 2x4, 3 seats, 4.2L, tires 235/70R16."
+  },
+  {
+   "asset_number": "TR-26",
+   "name": "Truck 26 \u2013 AquaMan",
+   "category": "Truck",
+   "make": "Chevrolet",
+   "model": "E3500",
+   "serial": "1GBHG31R7Y1174252",
+   "year": 2000,
+   "truck": "Truck 26",
+   "notes": "Plate: 158Y86. Van, 2x4, 2 seats, 5.7L, tires 245/75R16."
+  },
+  {
+   "asset_number": "TR-27",
+   "name": "Truck 27 \u2013 Lawn Van Ram",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster",
+   "serial": "3C6TRVCGXKE541096",
+   "year": 2019,
+   "truck": "Truck 27",
+   "notes": "Plate: 2962A1. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-28",
+   "name": "Truck 28 \u2013 Keith",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 1500",
+   "serial": "3GTU2TEC7FG104229",
+   "year": 2015,
+   "truck": "Truck 28",
+   "notes": "Plate: 2963A1. Short bed, 4x4, 6 seats, 5.3L, tires 265/70R16."
+  },
+  {
+   "asset_number": "TR-29",
+   "name": "Truck 29 \u2013 Mr Tea",
+   "category": "Truck",
+   "make": "Isuzu",
+   "model": "W4500",
+   "serial": "J8BE5B16667301174",
+   "year": 2006,
+   "truck": "Truck 29",
+   "notes": "Plate: 8997B8. Dump bed, 2x4, 3 seats, 5.2L, tires 225/70R19.5 HD."
+  },
+  {
+   "asset_number": "TR-30",
+   "name": "Truck 30 \u2013 Saul Good Day",
+   "category": "Truck",
+   "make": "RAM",
+   "model": "Promaster",
+   "serial": "3C6LRVCG1RE115033",
+   "year": 2024,
+   "truck": "Truck 30",
+   "notes": "Plate: 4460C5. Van, 2x4, 2 seats, 3.6L, tires 225/75R16."
+  },
+  {
+   "asset_number": "TR-31",
+   "name": "Truck 31 \u2013 RIP",
+   "category": "Truck",
+   "make": "GMC",
+   "model": "Sierra 2500",
+   "serial": "1GTHC24U06E272630",
+   "year": 2006,
+   "truck": "Truck 31",
+   "notes": "Plate: not listed. Long bed, 2x4, 3 seats, 6.0L, tires 245/70R16."
+  },
+  {
+   "asset_number": "TR-32",
+   "name": "Truck 32 \u2013 The Cage",
+   "category": "Truck",
+   "make": "Chevrolet",
+   "model": "3500",
+   "serial": "1GBJC34U93E286968",
+   "year": 2003,
+   "truck": "Truck 32",
+   "notes": "Plate: 699M43. Long bed, 2x4, 3 seats, 6.0L."
+  }
+ ],
+ "work_orders": [
+  {
+   "asset_number": "TR-01",
+   "title": "Radio mic",
+   "description": "From the truck repairs list for Truck 1 (OG GMC)."
+  },
+  {
+   "asset_number": "TR-01",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 1 (OG GMC)."
+  },
+  {
+   "asset_number": "TR-01",
+   "title": "Ignition switch",
+   "description": "From the truck repairs list for Truck 1 (OG GMC)."
+  },
+  {
+   "asset_number": "TR-01",
+   "title": "Leaks",
+   "description": "From the truck repairs list for Truck 1 (OG GMC)."
+  },
+  {
+   "asset_number": "TR-01",
+   "title": "Oil change due at 205k mi",
+   "description": "From the truck repairs list for Truck 1 (OG GMC)."
+  },
+  {
+   "asset_number": "TR-02",
+   "title": "Drag link",
+   "description": "From the truck repairs list for Truck 2 (Kool Aid)."
+  },
+  {
+   "asset_number": "TR-02",
+   "title": "Oil change due at 174,705 mi (or 4/27/26)",
+   "description": "From the truck repairs list for Truck 2 (Kool Aid)."
+  },
+  {
+   "asset_number": "TR-03",
+   "title": "Backup camera recall",
+   "description": "From the truck repairs list for Truck 3 (Walter)."
+  },
+  {
+   "asset_number": "TR-03",
+   "title": "Brake light on in dash",
+   "description": "From the truck repairs list for Truck 3 (Walter)."
+  },
+  {
+   "asset_number": "TR-03",
+   "title": "Oil change due at 55k mi",
+   "description": "From the truck repairs list for Truck 3 (Walter)."
+  },
+  {
+   "asset_number": "TR-03",
+   "title": "Roof marker lights",
+   "description": "From the truck repairs list for Truck 3 (Walter)."
+  },
+  {
+   "asset_number": "TR-04",
+   "title": "Backup camera recall",
+   "description": "From the truck repairs list for Truck 4 (Jesse)."
+  },
+  {
+   "asset_number": "TR-04",
+   "title": "Oil change due at 47,247 mi (or 4/27/26)",
+   "description": "From the truck repairs list for Truck 4 (Jesse)."
+  },
+  {
+   "asset_number": "TR-05",
+   "title": "Tail lights",
+   "description": "From the truck repairs list for Truck 5 (Green Goblin)."
+  },
+  {
+   "asset_number": "TR-05",
+   "title": "Oil change",
+   "description": "From the truck repairs list for Truck 5 (Green Goblin)."
+  },
+  {
+   "asset_number": "TR-05",
+   "title": "Check brakes",
+   "description": "From the truck repairs list for Truck 5 (Green Goblin)."
+  },
+  {
+   "asset_number": "TR-06",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 6 (Shredder)."
+  },
+  {
+   "asset_number": "TR-06",
+   "title": "Tire pressure monitor",
+   "description": "From the truck repairs list for Truck 6 (Shredder)."
+  },
+  {
+   "asset_number": "TR-06",
+   "title": "Oil change due at 150k mi",
+   "description": "From the truck repairs list for Truck 6 (Shredder)."
+  },
+  {
+   "asset_number": "TR-07",
+   "title": "Door lock module",
+   "description": "From the truck repairs list for Truck 7 (Toolbox F150)."
+  },
+  {
+   "asset_number": "TR-07",
+   "title": "Ignition switch",
+   "description": "From the truck repairs list for Truck 7 (Toolbox F150)."
+  },
+  {
+   "asset_number": "TR-07",
+   "title": "Door ajar switch or module issue",
+   "description": "From the truck repairs list for Truck 7 (Toolbox F150)."
+  },
+  {
+   "asset_number": "TR-07",
+   "title": "Alignment",
+   "description": "From the truck repairs list for Truck 7 (Toolbox F150)."
+  },
+  {
+   "asset_number": "TR-07",
+   "title": "Oil change due at 135k mi",
+   "description": "From the truck repairs list for Truck 7 (Toolbox F150)."
+  },
+  {
+   "asset_number": "TR-08",
+   "title": "Oil change",
+   "description": "From the truck repairs list for Truck 8 (Donner Party)."
+  },
+  {
+   "asset_number": "TR-08",
+   "title": "Passenger DT light",
+   "description": "From the truck repairs list for Truck 8 (Donner Party)."
+  },
+  {
+   "asset_number": "TR-09",
+   "title": "Rear axle leak",
+   "description": "From the truck repairs list for Truck 9 (Virgin)."
+  },
+  {
+   "asset_number": "TR-09",
+   "title": "Seat belt issue (check)",
+   "description": "From the truck repairs list for Truck 9 (Virgin)."
+  },
+  {
+   "asset_number": "TR-09",
+   "title": "Right front tire balding",
+   "description": "From the truck repairs list for Truck 9 (Virgin)."
+  },
+  {
+   "asset_number": "TR-09",
+   "title": "Alignment",
+   "description": "From the truck repairs list for Truck 9 (Virgin)."
+  },
+  {
+   "asset_number": "TR-10",
+   "title": "Oil change due at 107,901 mi (or 4/27/26)",
+   "description": "From the truck repairs list for Truck 10 (Starbelly)."
+  },
+  {
+   "asset_number": "TR-11",
+   "title": "Oil change due at 326,161 mi (or 4/27/26)",
+   "description": "From the truck repairs list for Truck 11 (Dump Truck)."
+  },
+  {
+   "asset_number": "TR-11",
+   "title": "Rebuild front brakes at next pad change",
+   "description": "From the truck repairs list for Truck 11 (Dump Truck)."
+  },
+  {
+   "asset_number": "TR-12",
+   "title": "Oil change due at 87k mi",
+   "description": "From the truck repairs list for Truck 12 (Lime)."
+  },
+  {
+   "asset_number": "TR-12",
+   "title": "Seat belt issue (check)",
+   "description": "From the truck repairs list for Truck 12 (Lime)."
+  },
+  {
+   "asset_number": "TR-13",
+   "title": "Driver-side DT light",
+   "description": "From the truck repairs list for Truck 13 (Dejulio)."
+  },
+  {
+   "asset_number": "TR-13",
+   "title": "Oil change due at 70k mi",
+   "description": "From the truck repairs list for Truck 13 (Dejulio)."
+  },
+  {
+   "asset_number": "TR-13",
+   "title": "Windshield chips",
+   "description": "From the truck repairs list for Truck 13 (Dejulio)."
+  },
+  {
+   "asset_number": "TR-15",
+   "title": "Minor oil leaks",
+   "description": "From the truck repairs list for Truck 15 (Rosemary)."
+  },
+  {
+   "asset_number": "TR-15",
+   "title": "DT light",
+   "description": "From the truck repairs list for Truck 15 (Rosemary)."
+  },
+  {
+   "asset_number": "TR-15",
+   "title": "Oil change due at 122k mi",
+   "description": "From the truck repairs list for Truck 15 (Rosemary)."
+  },
+  {
+   "asset_number": "TR-17",
+   "title": "Driver tail light",
+   "description": "From the truck repairs list for Truck 17 (Bobby)."
+  },
+  {
+   "asset_number": "TR-17",
+   "title": "Backup camera recall",
+   "description": "From the truck repairs list for Truck 17 (Bobby)."
+  },
+  {
+   "asset_number": "TR-17",
+   "title": "Inspect brakes",
+   "description": "From the truck repairs list for Truck 17 (Bobby)."
+  },
+  {
+   "asset_number": "TR-17",
+   "title": "Oil change",
+   "description": "From the truck repairs list for Truck 17 (Bobby)."
+  },
+  {
+   "asset_number": "TR-18",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 18 (Waterboy)."
+  },
+  {
+   "asset_number": "TR-18",
+   "title": "Oil change due at 228k mi",
+   "description": "From the truck repairs list for Truck 18 (Waterboy)."
+  },
+  {
+   "asset_number": "TR-19",
+   "title": "A/C work",
+   "description": "From the truck repairs list for Truck 19 (Packrat)."
+  },
+  {
+   "asset_number": "TR-19",
+   "title": "Oil change due at 121,200 mi",
+   "description": "From the truck repairs list for Truck 19 (Packrat)."
+  },
+  {
+   "asset_number": "TR-19",
+   "title": "Driver window sticks",
+   "description": "From the truck repairs list for Truck 19 (Packrat)."
+  },
+  {
+   "asset_number": "TR-20",
+   "title": "Oil change due at 75,039 mi",
+   "description": "From the truck repairs list for Truck 20 (Bruce)."
+  },
+  {
+   "asset_number": "TR-20",
+   "title": "Passenger-side brake light",
+   "description": "From the truck repairs list for Truck 20 (Bruce)."
+  },
+  {
+   "asset_number": "TR-21",
+   "title": "Oil change due at 60k mi",
+   "description": "From the truck repairs list for Truck 21 (Tundra)."
+  },
+  {
+   "asset_number": "TR-22",
+   "title": "Backup camera recall",
+   "description": "From the truck repairs list for Truck 22 (Tuco)."
+  },
+  {
+   "asset_number": "TR-22",
+   "title": "Oil change due at 96,231 mi (or 4/27/26)",
+   "description": "From the truck repairs list for Truck 22 (Tuco)."
+  },
+  {
+   "asset_number": "TR-22",
+   "title": "Check brakes",
+   "description": "From the truck repairs list for Truck 22 (Tuco)."
+  },
+  {
+   "asset_number": "TR-22",
+   "title": "License plate light",
+   "description": "From the truck repairs list for Truck 22 (Tuco)."
+  },
+  {
+   "asset_number": "TR-23",
+   "title": "Adjust parking brake",
+   "description": "From the truck repairs list for Truck 23 (Muscle Milk)."
+  },
+  {
+   "asset_number": "TR-23",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 23 (Muscle Milk)."
+  },
+  {
+   "asset_number": "TR-23",
+   "title": "Oil change due at 131k mi",
+   "description": "From the truck repairs list for Truck 23 (Muscle Milk)."
+  },
+  {
+   "asset_number": "TR-24",
+   "title": "Exhaust manifold",
+   "description": "From the truck repairs list for Truck 24 (Hamilton)."
+  },
+  {
+   "asset_number": "TR-24",
+   "title": "Replace A/C condenser",
+   "description": "From the truck repairs list for Truck 24 (Hamilton)."
+  },
+  {
+   "asset_number": "TR-24",
+   "title": "Oil change due at 134,357 mi",
+   "description": "From the truck repairs list for Truck 24 (Hamilton)."
+  },
+  {
+   "asset_number": "TR-25",
+   "title": "Intermittent airbag light",
+   "description": "From the truck repairs list for Truck 25 (Rodney)."
+  },
+  {
+   "asset_number": "TR-25",
+   "title": "Oil change due at 116k mi",
+   "description": "From the truck repairs list for Truck 25 (Rodney)."
+  },
+  {
+   "asset_number": "TR-26",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 26 (AquaMan)."
+  },
+  {
+   "asset_number": "TR-26",
+   "title": "Wipers",
+   "description": "From the truck repairs list for Truck 26 (AquaMan)."
+  },
+  {
+   "asset_number": "TR-26",
+   "title": "Replace transmission",
+   "description": "From the truck repairs list for Truck 26 (AquaMan)."
+  },
+  {
+   "asset_number": "TR-26",
+   "title": "Replace power steering pump",
+   "description": "From the truck repairs list for Truck 26 (AquaMan)."
+  },
+  {
+   "asset_number": "TR-26",
+   "title": "Inspect sway bar",
+   "description": "From the truck repairs list for Truck 26 (AquaMan)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "Backup camera recall",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "License plate light",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "Inspect brakes",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "Roof marker light",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "Windshield chip",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-27",
+   "title": "Oil change due at 86k mi",
+   "description": "From the truck repairs list for Truck 27 (Lawn Van Ram)."
+  },
+  {
+   "asset_number": "TR-28",
+   "title": "Check for seat belt recall",
+   "description": "From the truck repairs list for Truck 28 (Keith)."
+  },
+  {
+   "asset_number": "TR-28",
+   "title": "Transmission fluid swap",
+   "description": "From the truck repairs list for Truck 28 (Keith)."
+  },
+  {
+   "asset_number": "TR-28",
+   "title": "Check engine light",
+   "description": "From the truck repairs list for Truck 28 (Keith)."
+  },
+  {
+   "asset_number": "TR-28",
+   "title": "Oil change due at 123k mi",
+   "description": "From the truck repairs list for Truck 28 (Keith)."
+  },
+  {
+   "asset_number": "TR-29",
+   "title": "Wiper blades",
+   "description": "From the truck repairs list for Truck 29 (Mr Tea)."
+  },
+  {
+   "asset_number": "TR-29",
+   "title": "Driver headlight out",
+   "description": "From the truck repairs list for Truck 29 (Mr Tea)."
+  },
+  {
+   "asset_number": "TR-29",
+   "title": "Head gasket",
+   "description": "From the truck repairs list for Truck 29 (Mr Tea)."
+  },
+  {
+   "asset_number": "TR-30",
+   "title": "Oil change due at 18.5k mi",
+   "description": "From the truck repairs list for Truck 30 (Saul Good Day)."
+  },
+  {
+   "asset_number": "TR-31",
+   "title": "Rear tires",
+   "description": "From the truck repairs list for Truck 31 (RIP)."
+  },
+  {
+   "asset_number": "TR-31",
+   "title": "Windshield chip",
+   "description": "From the truck repairs list for Truck 31 (RIP)."
+  },
+  {
+   "asset_number": "TR-32",
+   "title": "Oil change",
+   "description": "From the truck repairs list for Truck 32 (The Cage)."
+  }
+ ]
+}

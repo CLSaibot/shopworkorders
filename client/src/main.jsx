@@ -16,6 +16,7 @@ const EquipmentList = lazy(() => import('./pages/EquipmentList'));
 const EquipmentDetail = lazy(() => import('./pages/EquipmentDetail'));
 const Inventory = lazy(() => import('./pages/Inventory'));
 const Reports = lazy(() => import('./pages/Reports'));
+const ImportTrucks = lazy(() => import('./pages/ImportTrucks'));
 
 function ManagerOnly({ children }) {
   const { isManager } = useAuth();
@@ -38,6 +39,7 @@ function Root() {
             <Route path="/equipment/:id" element={<EquipmentDetail />} />
             <Route path="/inventory" element={<ManagerOnly><Inventory /></ManagerOnly>} />
             <Route path="/reports" element={<ManagerOnly><Reports /></ManagerOnly>} />
+            <Route path="/import-trucks" element={<ManagerOnly><ImportTrucks /></ManagerOnly>} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
